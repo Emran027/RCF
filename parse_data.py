@@ -42,11 +42,7 @@ def parse_excel():
                 continue
             current_region = reg_str.capitalize()
 
-        if db_name:
-            current_db = str(db_name).strip()
-        elif db_status == "DB" or territory:
-            # If territory is present but db_name is empty, it might be a new group or we keep current_db
-            pass
+        db_clean = str(db_name).strip() if db_name else ""
             
         if sr_name:
             sr_clean = str(sr_name).strip()
@@ -62,7 +58,7 @@ def parse_excel():
                 
             regions_data[current_region].append({
                 "sr_name": sr_clean,
-                "db_name": current_db if current_db else ""
+                "db_name": db_clean
             })
 
     # Sort keys
