@@ -27,8 +27,8 @@ const saveSettingsBtn = document.getElementById('save-settings-btn');
 // Toast Element
 const toast = document.getElementById('toast');
 
-// Load settings from localStorage
-let apiUrl = localStorage.getItem('sheet_api_url') || '';
+// Load settings from localStorage or fallback to default Google Apps Script Web App URL
+let apiUrl = localStorage.getItem('sheet_api_url') || 'https://script.google.com/macros/s/AKfycbzu6PKpb-72luQjJNIIufwRIGxHqmhZWMDxOb-C9nD0GHWnc7u3vX04HTP2ygPK8Ixq/exec';
 
 // Initialize
 document.addEventListener('DOMContentLoaded', () => {
