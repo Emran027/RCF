@@ -4,6 +4,12 @@
  * Then Deploy as Web App -> Execute as 'Me', Access: 'Anyone'.
  */
 
+// Handle direct browser visits (GET requests)
+function doGet(e) {
+  return ContentService.createTextOutput("RD Field Force API is active and running. Please submit data through the web form.")
+    .setMimeType(ContentService.MimeType.TEXT);
+}
+
 function doPost(e) {
   try {
     // Parse the incoming JSON data
