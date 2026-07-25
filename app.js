@@ -274,10 +274,7 @@ routeForm.addEventListener('submit', async (e) => {
     try {
         const response = await fetch(apiUrl, {
             method: 'POST',
-            mode: 'no-cors', // Standard way to bypass CORS on simple Google Apps Script redirects
-            headers: {
-                'Content-Type': 'application/json'
-            },
+            mode: 'no-cors', // Avoids CORS pre-flight errors
             body: JSON.stringify(payload)
         });
         
