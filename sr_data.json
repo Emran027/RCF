@@ -1,0 +1,678 @@
+{
+  "Ctg": [
+    {
+      "sr_name": "Sobhan Goni",
+      "db_name": "M/S Bismillah Enterprise ( Futikchuri, Ctg North)"
+    },
+    {
+      "sr_name": "Md. Mohsin",
+      "db_name": "M/S Maiz Vandari Enterprise (Vatiary, Ctg)"
+    },
+    {
+      "sr_name": "Nazrul Islam",
+      "db_name": "M/S Elius Store ( Ranirhat, Ctg North)"
+    },
+    {
+      "sr_name": "6.0",
+      "db_name": "M/S Ma Store (Raujan, Ctg North)"
+    },
+    {
+      "sr_name": "Nur Alam",
+      "db_name": "M/S Ma Babar Dua Ent (Karnafuly, Ctg South)"
+    },
+    {
+      "sr_name": "Tanvir Hossen Wasif",
+      "db_name": "M/S SA Trading Zone (Potiya, Ctg)"
+    },
+    {
+      "sr_name": "Md. Osman Goni",
+      "db_name": "M/S Hazi Ayubnur Enterprise (Anwara,Ctg)"
+    },
+    {
+      "sr_name": "Mohammad Younus",
+      "db_name": "M/S Tahiya Enterprise (Boyalkhali-2,Ctg South)"
+    },
+    {
+      "sr_name": "4.0",
+      "db_name": "M/S Rahman Enterprise (Bash Khali, Ctg)"
+    },
+    {
+      "sr_name": "Md. Motiur Rahman",
+      "db_name": "M/S Mohiuddin Enterprise (Teknaf, Cox's Bazar)"
+    },
+    {
+      "sr_name": "Md. Joynul Uddin",
+      "db_name": "M/S Bismillah Trading (Ukhiya, Cox,s Bazar)"
+    },
+    {
+      "sr_name": "Mohammd Azim",
+      "db_name": "M/S Marufa Enterprise ( Cox's Bazar Sadar)"
+    },
+    {
+      "sr_name": "Abdur Rahman Mahim",
+      "db_name": "M/S Ma Enterprise (Chakuria, Cox's Bazar)"
+    },
+    {
+      "sr_name": "Md. Mehedi Hasan",
+      "db_name": "M/S Oli Enterprise (Teknaf, Cox's Bazar)"
+    }
+  ],
+  "Cumilla": [
+    {
+      "sr_name": "Arman Hossain",
+      "db_name": "M/S Hazi kader Store (Chandraganj, Luxmipur)"
+    },
+    {
+      "sr_name": "Reazul karim",
+      "db_name": "M/S B.R Enterprise (Matlab, Chandpur)"
+    },
+    {
+      "sr_name": "Shree Chandan Ray",
+      "db_name": "M/S Mosharaf Enterprise (Faridganj, Chandpur)"
+    },
+    {
+      "sr_name": "Md. Mizan Rahman",
+      "db_name": "M/S Farhan Store (Haziganj, chandpur)"
+    },
+    {
+      "sr_name": "Md Mehedi Hassan",
+      "db_name": "M/S Ma Babar Doa Enterprise (S.Matlab)"
+    },
+    {
+      "sr_name": "Md. Ruhul Amin Munsi",
+      "db_name": "M/S Polash Enterprise (Faridganj, Chandpur)"
+    },
+    {
+      "sr_name": "Md. Mozibul Haque Rasel",
+      "db_name": "M/S Gourab Enterprise (Chandpur Sadar-1)"
+    },
+    {
+      "sr_name": "Md. Rony",
+      "db_name": "M/S A.R Raiyan & Maisha Conf. (Bancharampur, B-Baria)"
+    },
+    {
+      "sr_name": "Md. Abbas Uddin",
+      "db_name": "M/S Bismillah Enterprise (Chandina, Comilla)"
+    },
+    {
+      "sr_name": "Nasim Uddin",
+      "db_name": "M/S Bismillah Enterprise (Chandina, Comilla)"
+    },
+    {
+      "sr_name": "Md. Jahangir Alam",
+      "db_name": "M/S Salim Store (Khila, Comilla South)"
+    },
+    {
+      "sr_name": "Hafijur Rahman",
+      "db_name": "M/S Ali Enterprise (Monohorganj, Comilla South)"
+    },
+    {
+      "sr_name": "Robiul Hosen",
+      "db_name": "M/S Bondhu Traders (Nangle Code, Comilla)"
+    },
+    {
+      "sr_name": "Robiul Alam-2",
+      "db_name": "M/S Khondker Store (Lalmai, Comilla)"
+    },
+    {
+      "sr_name": "Mohin uddin",
+      "db_name": "M/S Dip Enterprise (Lakshum, Cumilla)"
+    },
+    {
+      "sr_name": "1.0",
+      "db_name": "M/S Ma Enterprise (14 Gram, Comilla south)"
+    }
+  ],
+  "Gazipur": [
+    {
+      "sr_name": "Md. Mominur Rahman",
+      "db_name": "M/S Khondokar Enterprise (Mawna,Gazipur)"
+    },
+    {
+      "sr_name": "Md. Humayun kabir",
+      "db_name": "M/S Khondokar Enterprise (Mawna,Gazipur)"
+    },
+    {
+      "sr_name": "Altab Hossain",
+      "db_name": "M/S Fatema Enterprise (Bason Sarak, Gazipur North)"
+    },
+    {
+      "sr_name": "Md. Al-Amin",
+      "db_name": "M/S Al Mamun Enterprise ( Konabari, Gazipur)"
+    },
+    {
+      "sr_name": "Md. Emran",
+      "db_name": "M/S Nayan Enterprise (Salna, Gazipur Sadar)"
+    },
+    {
+      "sr_name": "1.0",
+      "db_name": "M/S FK Enterprise (Shofipur, Gazipur)"
+    },
+    {
+      "sr_name": "Jakir AL Mamun",
+      "db_name": "M/S Pinky Enterprise (Tongi,Gazipur)"
+    },
+    {
+      "sr_name": "3.0",
+      "db_name": "M/S Rahman Enterprise (Tongi, Gazipur)"
+    },
+    {
+      "sr_name": "Md. Shahadat Hossen",
+      "db_name": "M/S Ma Babar Doa (Horirampur, Manikganj)"
+    },
+    {
+      "sr_name": "Md. Azizul Haque",
+      "db_name": "M/S Jakia Enterprise (Gopalpur, Tangail)"
+    },
+    {
+      "sr_name": "Md. Sobuz Miah",
+      "db_name": "M/S Tawhid Enterprise (Donbari, Tangail)"
+    },
+    {
+      "sr_name": "Md. Shah Kalam",
+      "db_name": "M/S Kalam Enterprise (Kalihati, Tangail)"
+    },
+    {
+      "sr_name": "1.0",
+      "db_name": "M/S Tutul Traders (Mirzapur, Tangail)"
+    },
+    {
+      "sr_name": "Md.Kaimul Islam",
+      "db_name": "M/S Akanda & Brothers (Salonga, Sirajganj)"
+    },
+    {
+      "sr_name": "Md. Sonowar Hossain",
+      "db_name": "M/S Ma Babar Doa (Kazipur, Sirajganj)"
+    },
+    {
+      "sr_name": "Abdul Awal",
+      "db_name": "M/S Abir Enterprise (Belkochi, Shirajganj)"
+    },
+    {
+      "sr_name": "Md. Tarikul Islam",
+      "db_name": "M/S 4A Business Point (Shahjadpur, Sirajganj)"
+    },
+    {
+      "sr_name": "Md. Rakib Sultan",
+      "db_name": "M/S Bismiallah Store (Sirajganj Sadar)"
+    },
+    {
+      "sr_name": "Md. Sujon Islam",
+      "db_name": "M/S Jalal Enterprise (Lalpur, Natore)"
+    },
+    {
+      "sr_name": "Md. Malek",
+      "db_name": "M/S Bismillah Enterprise (Chapainababganj Sadar)"
+    }
+  ],
+  "Keraniganj": [
+    {
+      "sr_name": "Md. Saiful Islam",
+      "db_name": "M/S Mithila Enterprise ( Zinzira, Keyraniganj)"
+    },
+    {
+      "sr_name": "Md. Kutub Uddin",
+      "db_name": "M/S Mithila Enterprise ( Zinzira, Keyraniganj)"
+    },
+    {
+      "sr_name": "Md. Aslam",
+      "db_name": "M/S Bismillah Enterprise (Dohar, Keraniganj)"
+    },
+    {
+      "sr_name": "Md. Rifat Hossain",
+      "db_name": "M/S Josim Enterprise (Hasnabad, keraniganj)"
+    },
+    {
+      "sr_name": "2.0",
+      "db_name": "M/S Sorif Store (Kolatia, keraniganj)"
+    },
+    {
+      "sr_name": "Md. Rabiul",
+      "db_name": "M/S Bepari Telicom (Boktabali, Munsinganj)"
+    },
+    {
+      "sr_name": "Md. Kausar",
+      "db_name": "M/S Path Pradarshok Laibrary & Conf. (Munsiganj Sadar)"
+    },
+    {
+      "sr_name": "1.0",
+      "db_name": "M/S Path Pradarshok Laibrary & Conf. (Munsiganj Sadar)"
+    },
+    {
+      "sr_name": "Md. Rafiq Mia",
+      "db_name": "M/S R.S Enterprise (Mouchak, Narayanganj)"
+    },
+    {
+      "sr_name": "Liuon Mia",
+      "db_name": "M/S R.S Enterprise (Mouchak, Narayanganj)"
+    },
+    {
+      "sr_name": "Md. Saiful Islam",
+      "db_name": "M/S Taz Enterprise (Monohordi, Narsinghdi)"
+    },
+    {
+      "sr_name": "Md. Faruk Rahman",
+      "db_name": "M/S Rahman Traders (Polash, Narsingdi)"
+    },
+    {
+      "sr_name": "Md. Shohel Rana",
+      "db_name": "M/S Azan Enterprise ( Belabo, Norsinghdi)"
+    },
+    {
+      "sr_name": "Anwar Hossain Khan",
+      "db_name": "M/S Siam Traders (Narsingdi Sadar)"
+    },
+    {
+      "sr_name": "Md. Billal Hossain",
+      "db_name": "M/S Bismillah Enterprise (Araihazar, Narayanganj)"
+    },
+    {
+      "sr_name": "Md. Al-Amin",
+      "db_name": "M/S Tanvir Alam Enterprise (Madan, Narayanganj)"
+    },
+    {
+      "sr_name": "Md. Al-Amin-2",
+      "db_name": "M/S N.H Enterprise (Siddirganj, Narayanganj)"
+    },
+    {
+      "sr_name": "Md. Sifat Bepari",
+      "db_name": "M/S Sanaullah Traders (Rupganj, Narayanganj)"
+    },
+    {
+      "sr_name": "2.0",
+      "db_name": "M/S Samira Traders (Gawsia, Narayanganj)"
+    },
+    {
+      "sr_name": "Md. Faruk Mia",
+      "db_name": "M/S TSK Enterprise (Nabinagar,B-Baria)"
+    },
+    {
+      "sr_name": "Rajes Shen",
+      "db_name": "M/S Kabbo Enterprise (Sorail, B-Baria)"
+    },
+    {
+      "sr_name": "Sahid Miah",
+      "db_name": "M/S Roja Moni Traders (Nabinagar, B-Baria)"
+    },
+    {
+      "sr_name": "Al-Amin",
+      "db_name": "M/S Bismillah Furniture (Bijoynagar, B-Baria)"
+    },
+    {
+      "sr_name": "1.0",
+      "db_name": "M/S Bhai Bhai Enterprise (Suhilpur, B-Baria Sadar)"
+    }
+  ],
+  "Mymensingh": [
+    {
+      "sr_name": "Khondakar Azadur Rahman",
+      "db_name": "M/S Ranjeet Store (Mymensingh Sadar)"
+    },
+    {
+      "sr_name": "Md. Shahin Sarker",
+      "db_name": "M/S Ranjeet Store (Mymensingh Sadar)"
+    },
+    {
+      "sr_name": "Md. Al-Amin Mir",
+      "db_name": "M/S Kawser Store (Tarakanda, Mymensingh)"
+    },
+    {
+      "sr_name": "Md. Masud Parves",
+      "db_name": "M/S Arafat Enterprise (Haluagath, Mymensingh)"
+    },
+    {
+      "sr_name": "Mehedi Hasan",
+      "db_name": "M/S Impaire Enterprise (Gaffargaon, Mymensingh)"
+    },
+    {
+      "sr_name": "Mizanur Rahman",
+      "db_name": "M/S Vai Vai Enterprise (Gouripur, Mymensingh)"
+    },
+    {
+      "sr_name": "Mahadi Hasan",
+      "db_name": "M/S Shama Poltry & Dairy Hasary (Valuka, Mymensingh)"
+    },
+    {
+      "sr_name": "Md. Mostakim",
+      "db_name": "M/S Satata Enterprise ( Fulpur, Mymensingh)"
+    },
+    {
+      "sr_name": "Debashish Saha",
+      "db_name": "M/S Ma Enterprise (Kolmakanda, Netrokona)"
+    },
+    {
+      "sr_name": "Abdullah",
+      "db_name": "M/S Agragoti Enterprise (Netrokona Sadar)"
+    },
+    {
+      "sr_name": "Bijoy chandra Bishshash",
+      "db_name": "M/S Agragoti Enterprise (Netrokona Sadar)"
+    },
+    {
+      "sr_name": "Shofiqul Islam",
+      "db_name": "M/S Al Arafat Enterprise (Mosarafganj,Jamalpur)"
+    },
+    {
+      "sr_name": "Md. Mamun",
+      "db_name": "M/S Motashim Enterprise (Sarishabari, Jamalpur)"
+    },
+    {
+      "sr_name": "Mohammad Faizul Karim",
+      "db_name": "M/S Dulal Enterprise (Mahmudpur,Jamalpur)"
+    },
+    {
+      "sr_name": "Ebrahim kholil",
+      "db_name": "M/S Ripon Enterprise (Jamalpur Sadar)"
+    },
+    {
+      "sr_name": "Shakibul Islam",
+      "db_name": "M/S Rafi Enterprise (Nurundi, Jamalpur)"
+    },
+    {
+      "sr_name": "Md. Altaf Hossain",
+      "db_name": "M/S Tafim Enterprise ( Dewanganj,Jamalpur)"
+    },
+    {
+      "sr_name": "1.0",
+      "db_name": "M/S Shifat & Rifat Enterprise (Madarganj, Jamalpur)"
+    },
+    {
+      "sr_name": "Md. Morshed",
+      "db_name": "M/S Choton Store (Hosenpur, Kishorganj)"
+    },
+    {
+      "sr_name": "Md. Delwar Hossain",
+      "db_name": "M/S Orin Enterprise (Bajitpur, Kishorganj)"
+    },
+    {
+      "sr_name": "Md. Omar Faruk",
+      "db_name": "M/S Vai Vai Enterprise (Kishorganj Sadar)"
+    },
+    {
+      "sr_name": "Muklesur Rahman",
+      "db_name": "M/S Shohel Store (Nandail , Mymensingh)"
+    }
+  ],
+  "Noakhali": [
+    {
+      "sr_name": "Md. Peyar Hossain",
+      "db_name": "M/S Kazi Traders (Sonaimuri, Noakhali)"
+    },
+    {
+      "sr_name": "Md. Johir Uddin",
+      "db_name": "M/S Ma D.Store (Senbug, Noakhali)"
+    },
+    {
+      "sr_name": "Md. Kofil uddin",
+      "db_name": "M/S Ma D.Store (Senbug, Noakhali)"
+    },
+    {
+      "sr_name": "Nur Hossain",
+      "db_name": "M/S S.S Shoes Enterprise ( Chatkhil, Noakhali)"
+    },
+    {
+      "sr_name": "Md. Jahid Islam",
+      "db_name": "M/S Anas Tea House (Ramganj, Luxmipur)"
+    },
+    {
+      "sr_name": "Md. Rayhan Hossen",
+      "db_name": "M/S Nahar Enterprise ( Chatkhil, Luxmipur)"
+    },
+    {
+      "sr_name": "Abdul Awal",
+      "db_name": "M/S Abu Sayed Store (Basurhat,Noakhali)"
+    },
+    {
+      "sr_name": "Ohidur Rahman",
+      "db_name": "M/S Sahriar Enterprise (Kabirhat, Noakhali South)"
+    },
+    {
+      "sr_name": "Jihad Chowdhury",
+      "db_name": "M/S Bhuiya Traders (Rajganj, Noakhali)"
+    },
+    {
+      "sr_name": "Md. Amran Hossain",
+      "db_name": "M/S Rifat Traders (Noakhali Sadar)"
+    },
+    {
+      "sr_name": "Parvez Hossain",
+      "db_name": "M/S Bahar Traders (Karmollah Bazar, Noakhali Sadar)"
+    },
+    {
+      "sr_name": "Anwarul Karim Kandokar",
+      "db_name": "M/S Ijjutpur Store (Chagol naiya,Feni)"
+    },
+    {
+      "sr_name": "Md. Saddam Hossen",
+      "db_name": "M/S Momin Enterprise (Dgon Buiya,Feni)"
+    },
+    {
+      "sr_name": "Abdullah Al Monjur",
+      "db_name": "M/S Al Modina Enterprise (Lemoa, Feni)"
+    },
+    {
+      "sr_name": "Nikkon Sen",
+      "db_name": "M/S Emampur Store (Baroihat, Feni)"
+    },
+    {
+      "sr_name": "Md. Saleh Ahmed",
+      "db_name": "M/S Chawdhury Enterprise ( Monnara, Feni)"
+    },
+    {
+      "sr_name": "1.0",
+      "db_name": "M/S Ma Enterprise (Sonagazi-2, Feni)"
+    },
+    {
+      "sr_name": "Md. Murad Hossain",
+      "db_name": "M/S Swapno Traders (Kamalganj, Luxmipur)"
+    },
+    {
+      "sr_name": "Md. Anowar Hossen",
+      "db_name": "M/S Rokeya Enterprise (Luxmipur Sadar)"
+    },
+    {
+      "sr_name": "Miraz Hossain",
+      "db_name": "M/S Rokeya Enterprise (Luxmipur Sadar)"
+    },
+    {
+      "sr_name": "Md. Rasedul Alam",
+      "db_name": "M/S Ma Babar Doa Enterprise (Chandraganj-1, Luxmipur)"
+    },
+    {
+      "sr_name": "Md. Al-Amin Ashik",
+      "db_name": "M/S Ma Babar Doa Enterprise (Chandraganj-1, Luxmipur)"
+    },
+    {
+      "sr_name": "Md. Nur Alam",
+      "db_name": "M/S Rashal Traders ( Raipur, Luxmipur)"
+    },
+    {
+      "sr_name": "1.0",
+      "db_name": "M/S Beg Traders (Poder Bazar, Luxmipur)"
+    }
+  ],
+  "Rangpur": [
+    {
+      "sr_name": "Md. Riazul Islam",
+      "db_name": "M/S Shourob Enterprise (Modern Mor)"
+    },
+    {
+      "sr_name": "Md. Ahsan Habib",
+      "db_name": "M/S Talukder Enterprise (Vogibalapara)"
+    },
+    {
+      "sr_name": "Md. Rayhan Mia",
+      "db_name": "M/S Nasrin Traders (Rangpur Sadar)"
+    },
+    {
+      "sr_name": "Md. Ashraful Islam",
+      "db_name": "M/S Sultan Traders (kawnia, Rangpur)"
+    },
+    {
+      "sr_name": "Md. Mizanur Rahman",
+      "db_name": "M/S Satata Traders (Rangpur Sadar)"
+    },
+    {
+      "sr_name": "Md. Rakib",
+      "db_name": "M/S Nuha Enterprise (Mithapukur, Gaibanda)"
+    },
+    {
+      "sr_name": "2.0",
+      "db_name": "M/S Jakia Traders (Mithapukur, Ranpur)"
+    },
+    {
+      "sr_name": "Md. Monarul Islam",
+      "db_name": "M/S Ahahe Traders (Fulchari, Gaibandha)"
+    },
+    {
+      "sr_name": "Md.Shahabaj Azam",
+      "db_name": "M/S Safa Enterprise (Sadar, Bagura)"
+    },
+    {
+      "sr_name": "2.0",
+      "db_name": "M/S Bondhu Traders (Adamdigi, Bogura)"
+    },
+    {
+      "sr_name": "Md. Anisur Rahman",
+      "db_name": "M/S MHR Traders (Ulipur, Kurigram)"
+    },
+    {
+      "sr_name": "Md. Hasem Ali",
+      "db_name": "M/S Ma Traders (Lalmonirhat Sadar)"
+    },
+    {
+      "sr_name": "Md. Rokonuzzaman",
+      "db_name": "M/S Tumpa Traders (Patgram, Lalmonirhat)"
+    },
+    {
+      "sr_name": "Md Sohel Babu",
+      "db_name": "M/S Sristy Enterprise (Bhurangamari, Lalmonirhat)"
+    },
+    {
+      "sr_name": "Md. Nur Amin Islam",
+      "db_name": "M/S Jannat Traders (Hatibanda, Lalmonirhat)"
+    },
+    {
+      "sr_name": "Rakibul Islam",
+      "db_name": "M/S Nuri Store (Nageshwari,Kurigram)"
+    },
+    {
+      "sr_name": "Musfiqur Rahman Manik",
+      "db_name": "M/S Ferdousi Traders (Jaldhaka)"
+    },
+    {
+      "sr_name": "Md. Asadul Islam",
+      "db_name": "M/S Ma Babar Doa Traders (Tetulia,Panchagar)"
+    },
+    {
+      "sr_name": "Madhu Ram",
+      "db_name": "M/S Shohana Enterprise ( Nilphamary Sadar)"
+    },
+    {
+      "sr_name": "Md. Rahatul Alam Azad",
+      "db_name": "M/S Uttoron Paper House (Saiyedpur, Nilphamary)"
+    },
+    {
+      "sr_name": "Md. Lotifur Rahman",
+      "db_name": "M/S Shefa Enterprise (Bhoda, Panchagar)"
+    },
+    {
+      "sr_name": "Md. Khairul Islam",
+      "db_name": "M/S Mostakim Traders (Panchagar, Nilphamary)"
+    },
+    {
+      "sr_name": "Md. Rakib Islam",
+      "db_name": "M/S Bismillah Traders (Domar, Nilphamay)"
+    },
+    {
+      "sr_name": "Md. Hosen Ali",
+      "db_name": "M/S Ma Varaities Store (Rohiya, Thakurgaon)"
+    },
+    {
+      "sr_name": "Md. Sazzad Hossain",
+      "db_name": "M/S Nur Enterprise (Dinajpur Sadar)"
+    },
+    {
+      "sr_name": "Alomgir Islam",
+      "db_name": "M/S Bondhu Traders (Khanshama, Dinajpur)"
+    }
+  ],
+  "Sylhet": [
+    {
+      "sr_name": "Md. Rubel Ahammed",
+      "db_name": "M/S Ammajan Enterprise (Chatok,Sunamganj)"
+    },
+    {
+      "sr_name": "Md. Salman Ahmed",
+      "db_name": "M/S Ammajan Enterprise (Chatok,Sunamganj)"
+    },
+    {
+      "sr_name": "Shamim Ahmod",
+      "db_name": "M/S Sumaiya Enterprise (Ambari, Sunamganj)"
+    },
+    {
+      "sr_name": "Biraj Roy",
+      "db_name": "M/S Future Store (Sasna Bazar, Jamalgonj)"
+    },
+    {
+      "sr_name": "Md. Asaduzzaman Asad",
+      "db_name": "M/S Bhai Bhai Traders (South Surma)"
+    },
+    {
+      "sr_name": "Md. Kaiyum Islam",
+      "db_name": "M/S Bhai Bhai Traders (South Surma)"
+    },
+    {
+      "sr_name": "Subroto Das",
+      "db_name": "M/S Ma Baba Enterprise (Amberkhana,Sylhet)"
+    },
+    {
+      "sr_name": "Md. Imran Ali",
+      "db_name": "M/S Ma Baba Enterprise (Amberkhana,Sylhet)"
+    },
+    {
+      "sr_name": "Shovo Kar",
+      "db_name": "M/S Sohag Enterprise (Modina Market)"
+    },
+    {
+      "sr_name": "Sorbinda Das Shovra",
+      "db_name": "M/S Sohag Enterprise (Modina Market)"
+    },
+    {
+      "sr_name": "Md. Hillal Mia",
+      "db_name": "M/S Novinagar Varaities Store (Companyganj, Sylhet)"
+    },
+    {
+      "sr_name": "Dulu Dev",
+      "db_name": "M/S Islam Enterpirse (Balaganj,Sylhet)"
+    },
+    {
+      "sr_name": "Md. Romjan Ali",
+      "db_name": "M/S Ma Babar Doa (Fenchuganj, Sylhet)"
+    },
+    {
+      "sr_name": "3.0",
+      "db_name": "M/S Habib Enterprise (Jaintapur, Sylhet)"
+    },
+    {
+      "sr_name": "Anup Debnath Rinku",
+      "db_name": "M/S Pinki Traders ( Moulovibazar Sadar)"
+    },
+    {
+      "sr_name": "Samsuddin",
+      "db_name": "M/S Tawaf Enterprise (Kamalganj, Moulovibazar)"
+    },
+    {
+      "sr_name": "1.0",
+      "db_name": "M/S Tawaf Enterprise (Kamalganj, Moulovibazar)"
+    },
+    {
+      "sr_name": "Md. Shahin Mia",
+      "db_name": "M/S Sotota Varaities Store (Madobpur, Habiganj)"
+    },
+    {
+      "sr_name": "Bakul Kanti Das",
+      "db_name": "M/S Shomdip Store (Nabiganj, Sunamganj)"
+    }
+  ]
+}

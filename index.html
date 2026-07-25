@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>RD Field Force Route Collection</title>
+    <!-- Google Fonts for Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo-container">
+                <div class="logo-circle">
+                    <i class="fa-solid fa-route"></i>
+                </div>
+                <div>
+                    <h1>RD Field Force</h1>
+                    <p>রুট প্ল্যান কালেকশন ফর্ম</p>
+                </div>
+            </div>
+            <button id="settings-btn" class="icon-btn" title="কনফিগারেশন">
+                <i class="fa-solid fa-gear"></i>
+            </button>
+        </header>
+
+        <!-- Main Card Form -->
+        <main class="main-card">
+            <form id="route-form">
+                <!-- Step 1: Region Selection -->
+                <div class="form-group animate-fade-in">
+                    <label for="region-select">
+                        <span class="step-num">১</span> আপনার রিজিয়ন নির্বাচন করুন <span class="required">*</span>
+                    </label>
+                    <div class="select-wrapper">
+                        <select id="region-select" required>
+                            <option value="" disabled selected>রিজিয়ন সিলেক্ট করুন...</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down select-arrow"></i>
+                    </div>
+                </div>
+
+                <!-- Step 2: SR Selection -->
+                <div class="form-group animate-fade-in" id="sr-group" style="display: none;">
+                    <label for="sr-select">
+                        <span class="step-num">২</span> আপনার নাম নির্বাচন করুন <span class="required">*</span>
+                    </label>
+                    <div class="select-wrapper">
+                        <select id="sr-select" required>
+                            <option value="" disabled selected>আপনার নাম সিলেক্ট করুন...</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down select-arrow"></i>
+                    </div>
+                </div>
+
+                <!-- Step 3: DB / Dealer Name -->
+                <div class="form-group animate-fade-in" id="db-group" style="display: none;">
+                    <label for="db-input" id="db-label">
+                        <span class="step-num">৩</span> আপনার ডিলারের (DB) নাম
+                    </label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-store input-icon"></i>
+                        <input type="text" id="db-input" placeholder="ডিলারের নাম লোড হচ্ছে..." required>
+                    </div>
+                    <span class="input-hint" id="db-hint"></span>
+                </div>
+
+                <!-- Step 4: Route/Area Inputs -->
+                <div class="form-group animate-fade-in" id="routes-group" style="display: none;">
+                    <label>
+                        <span class="step-num">৪</span> আপনি যে রুট/এরিয়া গুলোতে সাপ্তাহিক ভিজিট করেন তার নাম লিখুন <span class="required">*</span>
+                    </label>
+                    <p class="section-desc">কমপক্ষে ৬টি রুট উল্লেখ করুন। প্রয়োজনে আরও যোগ করতে পারেন।</p>
+                    
+                    <div id="route-inputs-container" class="routes-grid">
+                        <!-- Standard 6 boxes will be injected by JS or hardcoded. Injecting by JS is cleaner -->
+                    </div>
+
+                    <button type="button" id="add-route-btn" class="btn-secondary">
+                        <i class="fa-solid fa-plus"></i> নতুন বক্স যোগ করুন
+                    </button>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-actions" id="submit-group" style="display: none;">
+                    <button type="submit" id="submit-btn" class="btn-primary">
+                        <span class="btn-text">ডাটা জমা দিন</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+            </form>
+        </main>
+
+        <!-- Settings Modal (Configuration for API URL) -->
+        <div id="settings-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2><i class="fa-solid fa-gears"></i> API কনফিগারেশন</h2>
+                    <button id="close-settings" class="close-btn">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <p class="modal-desc">গুগল শীটের সাথে ডাটা কানেক্ট করার জন্য Google Apps Script Web App URL-টি নিচে সেট করুন।</p>
+                    <div class="form-group">
+                        <label for="api-url-input">Google Web App URL:</label>
+                        <textarea id="api-url-input" placeholder="https://script.google.com/macros/s/.../exec" rows="3"></textarea>
+                    </div>
+                    <button id="save-settings-btn" class="btn-primary">সংরক্ষণ করুন</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success/Error Toast Notifications -->
+        <div id="toast" class="toast">
+            <div class="toast-icon"></div>
+            <div class="toast-message"></div>
+        </div>
+    </div>
+
+    <!-- Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>
